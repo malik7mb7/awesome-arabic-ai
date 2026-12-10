@@ -1,0 +1,41 @@
+name: Monthly link check
+
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm run check:fields
+      - id: check
+        run: npm run check:links -- --report link-report.md
+      - if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          {
+            echo "The monthly link check found dead links. Fix or remove these entries in data/entries.yaml."
+            echo
+            cat link-report.md
+          } > issue.md
+          title="Dead links found by the monthly check"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body-file issue.md
+          else
+            gh issue create --title "$title" --label "fix entry" --body-file issue.md || gh issue create --title "$title" --body-file issue.md
+          fi
+      - if: always()
+        run: test -f link-report.md && cat link-report.md >> "$GITHUB_STEP_SUMMARY" || true

@@ -1,0 +1,37 @@
+{
+  "name": "awesome-arabic-ai",
+  "version": "0.1.0",
+  "description": "A checked list of AI tools that work in Arabic, for builders: models, OCR, speech, embeddings, datasets and libraries, with dialect support, license and offline use.",
+  "type": "module",
+  "private": true,
+  "license": "CC0-1.0 AND MIT",
+  "author": "malik7mb7",
+  "homepage": "https://github.com/malik7mb7/awesome-arabic-ai#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malik7mb7/awesome-arabic-ai.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "check:fields": "node scripts/check-fields.mjs",
+    "check:links": "node scripts/check-links.mjs",
+    "test": "node --test",
+    "readme:check": "node scripts/readme-check.mjs README.md"
+  },
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "arabic",
+    "arabic-nlp",
+    "llm",
+    "speech-recognition",
+    "text-to-speech",
+    "ocr",
+    "machine-translation",
+    "datasets"
+  ]
+}

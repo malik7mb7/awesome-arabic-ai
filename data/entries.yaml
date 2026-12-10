@@ -1,0 +1,1295 @@
+# The list. Edit this file, then run: npm run build
+# Fields are explained in CONTRIBUTING.md.
+
+- name: 101 Billion Arabic Words Dataset
+  url: https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset
+  category: datasets
+  description: Web-crawled, cleaned Arabic text corpus of about 101 billion words for pretraining language models.
+  arabic: [msa, multi-dialect]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/ClusterlabAi/101_billion_arabic_words_dataset
+  note: Card says 'Mix of MSA & Arabic Dialects' without naming dialects. ~96 GB download. Last modified 2024-06.
+
+- name: ArabicWeb24
+  url: https://huggingface.co/datasets/lightonai/ArabicWeb24
+  category: datasets
+  description: Deduplicated Arabic web corpus of 28B+ tokens from a custom crawl, processed with datatrove.
+  arabic: [msa]
+  license: ODC-By
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/datasets/lightonai/ArabicWeb24
+  note: Gated on Hugging Face (auto-approval after accepting terms).
+
+- name: FineWeb-2 (Arabic subsets)
+  url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+  category: datasets
+  description: Filtered multilingual web corpus with separate configs for MSA (arb_Arab) and several Arabic dialects.
+  arabic: [msa, egyptian, levantine, gulf, iraqi, maghrebi]
+  license: ODC-By
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/main/README.md
+  note: "Arabic configs found: arb_Arab, arz_Arab, apc_Arab, ars_Arab, acm_Arab, ayp_Arab, ary_Arab, aeb_Arab, arq_Arab. Dialect mapping from ISO codes is mine. Last modified 2025-10."
+
+- name: CIDAR
+  url: https://huggingface.co/datasets/arbml/CIDAR
+  category: datasets
+  description: 10,000 Arabic instruction-response pairs reviewed for cultural relevance, for fine-tuning chat models.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/arbml/CIDAR
+  note: "~9.1k samples are ChatGPT translations of Alpagasus plus ~891 Arabic grammar items; human-reviewed."
+
+- name: Aya Dataset
+  url: https://huggingface.co/datasets/CohereLabs/aya_dataset
+  category: datasets
+  description: Human-written multilingual instruction-completion pairs, including MSA and several Arabic dialects.
+  arabic: [msa, egyptian, levantine, gulf, maghrebi]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/datasets/CohereLabs/aya_dataset
+  note: "Language tags: arb, arz, apc, ars, ary, acq (Yemeni, not mapped). Moved from CohereForAI to CohereLabs org."
+
+- name: Arabic-OpenHermes-2.5
+  url: https://huggingface.co/datasets/2A2I/Arabic-OpenHermes-2.5
+  category: datasets
+  description: Arabic translation of the OpenHermes 2.5 synthetic chat dataset, about 982k conversations.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/2A2I/Arabic-OpenHermes-2.5
+  note: "Source data is GPT-4-generated (tags: synthetic, GPT-4, Distillation); check upstream model terms for commercial use. Last modified 2024-03."
+
+- name: Tashkeela
+  url: https://huggingface.co/datasets/community-datasets/tashkeela
+  category: datasets
+  description: Fully diacritized Arabic text from 97 classical and modern books, used for diacritization models.
+  arabic: [classical, msa]
+  license: GPL-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/community-datasets/tashkeela
+  note: "Original home: https://sourceforge.net/projects/tashkeela/. GPL-2.0 is unusual for data; review before commercial use."
+
+- name: MASC (Massive Arabic Speech Corpus)
+  url: https://huggingface.co/datasets/pain/MASC
+  category: datasets
+  description: 1,000 hours of 16 kHz Arabic speech from 700+ YouTube channels, multi-regional and multi-genre.
+  arabic: [multi-dialect]
+  license: CC-BY-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/pain/MASC
+  note: "Gated: must agree not to identify speakers. Homepage on IEEE DataPort. Last modified 2023-06."
+
+- name: SADA
+  url: https://www.kaggle.com/datasets/sdaiancai/sada2022
+  category: datasets
+  description: About 667 hours of transcribed Saudi TV audio from 57+ shows, released by SDAIA for speech tasks.
+  arabic: [gulf]
+  license: CC-BY-NC-SA-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/khaledalganem/sada2022
+  note: Card says most audio is in Saudi dialects. License read from the HF mirror (converted from the Kaggle original); Kaggle page returned 200 but is JS-rendered. Non-commercial.
+
+- name: QASR
+  url: https://huggingface.co/datasets/QCRI/QASR
+  category: datasets
+  description: About 2,000 hours of transcribed Al Jazeera broadcast speech with dialect and code-switching coverage.
+  arabic: [msa, multi-dialect]
+  license: CC-BY-NC-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/QCRI/QASR
+  note: Non-commercial only. Download is via a request form linked from the card.
+
+- name: Common Voice (Arabic)
+  url: https://datacollective.mozillafoundation.org/datasets/cmu5wom3z00ceo107guxtg4xa
+  category: datasets
+  description: Crowd-sourced read Arabic speech with transcripts from Mozilla's Common Voice project (version 27.0).
+  arabic: [msa]
+  license: CC0-1.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://datacollective.mozillafoundation.org/datasets/cmu5wom3z00ceo107guxtg4xa
+  note: Since Oct 2025 Common Voice is distributed only via Mozilla Data Collective (account required); HF copies are deprecated. Variety not stated on page; recorded as msa.
+
+- name: ADI-20 Micro (NADI 2026)
+  url: https://huggingface.co/datasets/UBC-NLP/NADI_2026_ADI20_micro
+  category: datasets
+  description: Arabic dialect identification audio with 10 hours per variety across 19 dialects plus MSA.
+  arabic: [msa, egyptian, levantine, gulf, iraqi, maghrebi, sudanese]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/UBC-NLP/NADI_2026_ADI20_micro
+  note: Subset of ADI-17/ADI-20 used in the NADI 2026 shared task. Full ADI-20 (ArabicSpeech/ADI20, 3,556 h) has no stated license, so not listed.
+
+- name: ArzEn-MultiGenre
+  url: https://data.mendeley.com/datasets/6k97jty9xg/3
+  category: datasets
+  description: 25,557 Egyptian Arabic to English segment pairs from song lyrics, novels and TV subtitles.
+  arabic: [egyptian]
+  license: CC-BY-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/datasets/HeshamHaroon/ArzEn-MultiGenre
+  note: Original by Rania Al-Sabbagh on Mendeley Data (DOI 10.17632/6k97jty9xg.3); license and details read from the HF mirror card since the Mendeley page is JS-rendered.
+
+- name: Open Arabic LLM Leaderboard (OALL)
+  url: https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard
+  category: benchmarks
+  description: Public leaderboard that ranks open Arabic LLMs and chat models on a suite of Arabic tasks.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/spaces/OALL/Open-Arabic-LLM-Leaderboard
+  note: Space RUNNING; last modified 2025-10-09, so updates may have slowed.
+
+- name: ArabicMMLU
+  url: https://github.com/mbzuai-nlp/ArabicMMLU
+  category: benchmarks
+  description: Multiple-choice knowledge and reasoning questions from Arabic school exams across many subjects.
+  arabic: [msa]
+  license: CC-BY-NC-SA-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/mbzuai-nlp/ArabicMMLU
+  note: GitHub README says CC-BY-NC-SA-4.0; HF dataset (MBZUAI/ArabicMMLU) tags CC-BY-NC-4.0. Non-commercial either way. Repo last pushed 2024-09.
+
+- name: 3LM
+  url: https://github.com/tiiuae/3LM-benchmark
+  category: benchmarks
+  description: Arabic benchmark suite for STEM reasoning and code, with native and synthetic MCQs plus Arabic HumanEval/MBPP.
+  arabic: [msa]
+  license: Falcon LLM License
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/tiiuae/3LM-benchmark
+  note: License stated in README as Falcon LLM Licence (no SPDX license file). Datasets in HF collection tiiuae/3lm-arabic-benchmark. Repo last pushed 2026-02.
+
+- name: Arabic Broad Benchmark (ABB)
+  url: https://huggingface.co/datasets/silma-ai/arabic-broad-benchmark
+  category: benchmarks
+  description: 470 human-validated questions from 64 Arabic datasets covering 22 skills, with a scoring script.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/datasets/silma-ai/arabic-broad-benchmark
+  note: Gated (auto-approval). By SILMA.AI. Scoring mixes manual rules and LLM-as-judge.
+
+- name: Arabic LLM Broad Leaderboard (ABL)
+  url: https://huggingface.co/spaces/silma-ai/Arabic-LLM-Leaderboard
+  category: benchmarks
+  description: Leaderboard ranking LLMs on the Arabic Broad Benchmark questions.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/spaces/silma-ai/Arabic-LLM-Leaderboard
+  note: Space RUNNING, last modified 2026-12-02.
+
+- name: AraGen Leaderboard
+  url: https://huggingface.co/spaces/inception42/Leaderboards
+  category: benchmarks
+  description: Generative-evaluation leaderboard using the AraGen benchmark and 3C3H scoring, with other languages added.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/spaces/inception42/Leaderboards
+  note: Space now titled 'Multilingual Leaderboards'; AraGen data in inceptionai/AraGen. Last modified 2026-04.
+
+- name: BALSAM
+  url: https://benchmarks.ksaa.gov.sa/b/balsam
+  category: benchmarks
+  description: Multi-institution Arabic LLM index with 78 tasks and 50,000+ questions, plus a public leaderboard.
+  arabic: [msa]
+  license: Not stated (hosted leaderboard)
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://benchmarks.ksaa.gov.sa/b/balsam
+  note: Hosted by KSAA; sign-in required to submit models. No explicit data license seen.
+
+- name: ORCA
+  url: https://github.com/UBC-NLP/orca
+  category: benchmarks
+  description: Arabic language-understanding benchmark built from 60 datasets across seven NLU task clusters.
+  arabic: [msa, multi-dialect]
+  license: Apache-2.0
+  runs: both
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/UBC-NLP/orca
+  note: Public leaderboard at https://orca.dlnlp.ai (live). Repo last pushed 2023-10; encoder-era benchmark.
+
+- name: Open Universal Arabic ASR Leaderboard
+  url: https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard
+  category: benchmarks
+  description: Leaderboard comparing open-source Arabic speech recognition models across dialects.
+  arabic: [multi-dialect]
+  license: Apache-2.0
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard
+  note: Space RUNNING, last modified 2026-12-09.
+
+- name: Arabic Information Retrieval (AIR) Leaderboard
+  url: https://huggingface.co/spaces/Navid-AI/The-Arabic-IR-Leaderboard
+  category: benchmarks
+  description: Leaderboard comparing no-, full- and late-interaction retrieval models on Arabic retrieval tasks.
+  arabic: [msa]
+  license: Not stated (hosted leaderboard)
+  runs: cloud
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/api/spaces/Navid-AI/The-Arabic-IR-Leaderboard
+  note: No license on the Space. Last modified 2026-04.
+
+- name: CAMeL Tools
+  url: https://github.com/CAMeL-Lab/camel_tools
+  category: libraries
+  description: Python toolkit for Arabic pre-processing, morphological analysis, dialect identification, NER, and sentiment.
+  arabic: [msa, multi-dialect]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/CAMeL-Lab/camel_tools
+  note: v1.6.0 on PyPI (2026-06); repo pushed 2026-10. README lists dialect identification but does not name specific dialects in the README itself.
+
+- name: SinaTools
+  url: https://github.com/SinaLab/sinatools
+  category: libraries
+  description: Python toolkit for Arabic morphology tagging, nested NER, word sense disambiguation, and transliteration.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/SinaLab/sinatools
+  note: v1.0.9 on PyPI (2026-04). Includes the Wojood NER model (SinaLab/ArabicNER, MIT). README pins Python 3.11.11; some modules need a separate model download.
+
+- name: Stanza
+  url: https://github.com/stanfordnlp/stanza
+  category: libraries
+  description: Stanford NLP pipeline with an Arabic model for tokenization, POS tagging, lemmas, and dependency parsing.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://pypi.org/pypi/stanza/json
+  note: Multilingual library; Arabic model trained on UD_Arabic-PADT (per stanza performance page). v1.15.1 released 2026-11.
+
+- name: CAMeLBERT
+  url: https://github.com/CAMeL-Lab/CAMeLBERT
+  category: libraries
+  description: BERT models pre-trained on MSA, dialectal, and classical Arabic, loadable with Hugging Face Transformers.
+  arabic: [msa, classical, multi-dialect]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix
+  note: Model weights on HF are Apache-2.0; GitHub repo code is MIT. Repo last pushed 2024-06, but fine-tuned HF checkpoints updated 2025-10.
+
+- name: PyArabic
+  url: https://github.com/linuxscout/pyarabic
+  category: libraries
+  description: "Python functions for Arabic letters and text: character classes, diacritic removal, and tashkeel comparison."
+  arabic: [msa]
+  license: GPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/linuxscout/pyarabic
+  note: Last PyPI release 0.6.15 (2022-06); repo pushed 2026-01. GPL may matter for proprietary products.
+
+- name: Mishkal
+  url: https://github.com/linuxscout/mishkal
+  category: libraries
+  description: Rule-based Arabic diacritizer (tashkeel) usable as a Python library, CLI, or web app.
+  arabic: [msa]
+  license: GPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/linuxscout/mishkal
+  note: Last PyPI release 0.4.1 (2021-07); repo pushed 2025-09.
+
+- name: Qalsadi
+  url: https://github.com/linuxscout/qalsadi
+  category: libraries
+  description: Arabic morphological analyzer and lemmatizer for Python, working on fully or partially vocalized text.
+  arabic: [msa]
+  license: GPL (version not stated)
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/linuxscout/qalsadi
+  note: README and PyPI say GPL (version not stated; GitHub detects no LICENSE file). v0.5.1 released 2025-07.
+
+- name: CATT
+  url: https://github.com/abjadai/catt
+  category: libraries
+  description: Transformer-based Arabic diacritization models with a pip package and downloadable checkpoints.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/abjadai/catt
+  note: pip install catt-tashkeel (v1.0.2, 2025-07). License changed from CC-BY-NC to Apache-2.0 per README. Model checkpoints downloaded from GitHub Releases.
+
+- name: Maha
+  url: https://github.com/TRoboto/Maha
+  category: libraries
+  description: Python library for cleaning and parsing Arabic text, files, and folders, with optional streaming.
+  arabic: [msa]
+  license: BSD-3-Clause
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/TRoboto/Maha
+  note: PyPI package is 'mahad' (the PyPI name 'Maha' is an unrelated project). Last PyPI release 0.3.0 (2022-04); repo pushed 2026-12, possibly maintenance only.
+
+- name: Ar-PHP
+  url: https://github.com/khaled-alshamaa/ar-php
+  category: libraries
+  description: PHP library for Arabic search, transliteration, number spelling, glyph shaping, sentiment, and Hijri dates.
+  arabic: [msa]
+  license: LGPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://packagist.org/packages/khaled.alshamaa/ar-php
+  note: Latest Packagist release v7.0.0 (2025-03); repo pushed 2026-12. README also lists spell checker, soundex, and summarizer.
+
+- name: python-arabic-reshaper
+  url: https://github.com/mpcabd/python-arabic-reshaper
+  category: libraries
+  description: Reshapes Arabic letters into connected forms for rendering in images, PDFs, and other non-shaping targets.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://pypi.org/pypi/arabic-reshaper/json
+  note: PyPI name arabic-reshaper, v3.1.0 (2026-11). Usually paired with python-bidi.
+
+- name: python-bidi
+  url: https://github.com/MeirKriheli/python-bidi
+  category: libraries
+  description: Unicode bidirectional algorithm implementation for displaying right-to-left text in the correct visual order.
+  arabic: [msa]
+  license: LGPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/MeirKriheli/python-bidi
+  note: Not Arabic-specific (generic RTL/bidi); included because it is the standard companion to arabic-reshaper. v0.6.12 (2026-10).
+
+- name: quran-mcp
+  url: https://github.com/quran/quran-mcp
+  category: mcp
+  description: Quran.com-backed server for Quran text in several qira'at, translations, tafsir, search, and word morphology.
+  arabic: [classical]
+  license: Quran Foundation General Public License (QFGPL) 1.0
+  runs: both
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/quran/quran-mcp
+  note: Hosted endpoint https://quran.ai/mcp or self-host. QFGPL forbids commercial use and selling of the software (covers code only, not the Quran data). Listed in the official MCP registry as ai.quran/mcp.
+
+- name: Tafsir MCP
+  url: https://github.com/tafsircenter/tafsir-mcp
+  category: mcp
+  description: Quran server with Uthmani text, five classical tafsirs, and word-level grammatical and root analysis.
+  arabic: [classical]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/tafsircenter/tafsir-mcp
+  note: Code MIT, data CC BY 4.0. Published by Markaz Tafsir; PyPI tafsir-mcp v1.0.0 (2026-05); repo pushed 2026-06.
+
+- name: Quran Search Engine MCP
+  url: https://github.com/adelpro/quran-search-engine-mcp
+  category: mcp
+  description: Quran search, verse navigation, and lemma, root, and morphology lookup over stdio or Streamable HTTP.
+  arabic: [classical]
+  license: MIT
+  runs: both
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/adelpro/quran-search-engine-mcp
+  note: npx quran-search-engine-mcp, or public endpoint https://mcp.quran.us.kg/ (community-run). Repo pushed 2026-11; small project (6 stars).
+
+- name: Dorar Hadith MCP
+  url: https://github.com/ibnsaleem29/dorar-hadith-mcp
+  category: mcp
+  description: Searches hadith on Dorar.net, returning isnad, takhrij, commentary, and scholarly grading as published.
+  arabic: [classical]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/ibnsaleem29/dorar-hadith-mcp
+  note: Runs locally as a Claude Desktop extension (.mcpb) but queries dorar.net online. Community project; repo pushed 2026-08; listed in official MCP registry.
+
+- name: hadith-mcp
+  url: https://github.com/ovehbe/hadith-mcp
+  category: mcp
+  description: Serves canonical hadith in Arabic and English from a local SQLite corpus with cross-collection references.
+  arabic: [classical]
+  license: GPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/ovehbe/hadith-mcp
+  note: Small project (3 stars, repo pushed 2026-05). Data pipeline uses OpenAI embeddings (paid API) to build the database; data from hadith-json / Sunnah.com.
+
+- name: Jais 3
+  url: https://huggingface.co/collections/IFM/jais-3-6abba9df4f1173ec7ce2929d
+  category: llms
+  description: Arabic-English model family from 0.9B to 375B parameters with reasoning, tool use and agentic tasks.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/IFM/Jais-3-7B
+  note: Collection lives under the IFM org; individual weights are listed under inception42/ and IFM/. Card says Arabic and English only, no dialects named. Older inceptionai/jais-* models are superseded.
+
+- name: ALLaM
+  url: https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview
+  category: llms
+  description: Bilingual Arabic-English 7B instruct model from Saudi Arabia, pretrained on 5.2T tokens.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview
+  note: Still labeled preview; card metadata says apache-2.0 and the text points to a LICENSE file.
+
+- name: Fanar
+  url: https://huggingface.co/collections/QCRI/fanar-20-69c3e6bfe1e4876d9f391a47
+  category: llms
+  description: Arabic-English models from Qatar with reasoning, tool calling, and an official chat app and API.
+  arabic: [msa, gulf, levantine, egyptian]
+  license: Apache-2.0
+  runs: both
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/QCRI/Fanar-2-27B-Instruct
+  note: API at api.fanar.qa requires an access request; API pricing not verified.
+
+- name: SILMA 9B Instruct
+  url: https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0
+  category: llms
+  description: Arabic-English 9B instruct model built on Google Gemma 2.
+  arabic: [msa]
+  license: Gemma Terms of Use
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/silma-ai/SILMA-9B-Instruct-v1.0
+  note: "Last updated 2025-06; family collection: https://huggingface.co/collections/silma-ai/arabic-llm-models-673731611e65f533a0647136"
+
+- name: SILMA Kashif
+  url: https://huggingface.co/silma-ai/SILMA-Kashif-2B-Instruct-v1.0
+  category: llms
+  description: Small 2B model tuned to answer Arabic and English questions from supplied context in RAG pipelines.
+  arabic: [msa]
+  license: Gemma Terms of Use
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/silma-ai/SILMA-Kashif-2B-Instruct-v1.0
+
+- name: Atlas-Chat
+  url: https://huggingface.co/collections/MBZUAI-Paris/atlas-chat-683dd342aa81b037f8a1056e
+  category: llms
+  description: Gemma-based models in 2B, 9B and 27B sizes for chat and generation in Moroccan Darija.
+  arabic: [maghrebi]
+  license: Gemma Terms of Use
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/MBZUAI-Paris/Atlas-Chat-9B
+  note: Moroccan Darija specifically. 9B/27B last updated 2024-10, 2B in 2025-03.
+
+- name: Nile-Chat
+  url: https://huggingface.co/collections/MBZUAI-Paris/nile-chat-683ccfb564b44c0cca97a576
+  category: llms
+  description: Models for Egyptian Arabic that handle both Arabic script and Latin-script Arabizi.
+  arabic: [egyptian]
+  license: Gemma Terms of Use
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/MBZUAI-Paris/Nile-Chat-12B
+
+- name: Command R7B Arabic
+  url: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025
+  category: llms
+  description: 7B model from Cohere Labs tuned for Arabic and English enterprise tasks and RAG.
+  arabic: [msa]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025
+  note: Non-commercial license; gated download. Card says 'Arabic (MSA dialect)'.
+
+- name: Aya Expanse
+  url: https://huggingface.co/collections/CohereLabs/cohere-labs-aya-expanse-671a83d6b2c07c692beab3c3
+  category: llms
+  description: Multilingual 8B and 32B research models covering 23 languages, Arabic among them.
+  arabic: [msa]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CohereLabs/aya-expanse-8b
+  note: Non-commercial license; gated download.
+
+- name: Tiny Aya
+  url: https://huggingface.co/collections/CohereLabs/tiny-aya-698eeb98dbf892964d3b0cba
+  category: llms
+  description: Small 3.35B multilingual models from Cohere Labs, with region-focused variants and GGUF builds.
+  arabic: [msa]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CohereLabs/tiny-aya-global
+  note: Non-commercial license. Arabic is named in the tiny-aya-global card; check the regional variants (earth/fire/water) for coverage.
+
+- name: Command A Plus
+  url: https://huggingface.co/collections/CohereLabs/command-a-plus-6a0dc78aa5ef8d6cb05efbf9
+  category: llms
+  description: Cohere's open-weight model for tool use and enterprise tasks, trained on 48 languages including Arabic.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: both
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CohereLabs/command-a-plus-05-2026
+  note: "'both' assumes it is also served on the Cohere API; that was not confirmed on the model card."
+
+- name: Llama 4
+  url: https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+  category: llms
+  description: Meta's multimodal mixture-of-experts models; Arabic is one of 12 officially supported languages.
+  arabic: [msa]
+  license: Llama 4 Community License
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+  note: Gated download; the custom license has usage restrictions.
+
+- name: Falcon-H1
+  url: https://huggingface.co/collections/tiiuae/falcon-h1-6819f2795bc406da60fab8df
+  category: llms
+  description: Hybrid Transformer-Mamba model family from TII in sizes from 0.5B to 34B, multilingual including Arabic.
+  arabic: [msa]
+  license: Falcon LLM License
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct
+  note: Arabic support comes from the card's language metadata (ar); the card text only says 'Multilingual'. The dedicated Falcon-H1-Arabic has no public weights or API, only a chat demo.
+
+- name: Claude
+  url: https://platform.claude.com/docs/en/build-with-claude/multilingual-support
+  category: llms
+  description: Anthropic's hosted models; the multilingual docs list Arabic with published benchmark scores.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: paid
+  checked: 2026-12-10
+  source: https://platform.claude.com/docs/en/build-with-claude/multilingual-support
+
+- name: Gemini
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/models
+  category: llms
+  description: Google's hosted multimodal models; Arabic is on the official list of supported languages.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/models
+  note: Arabic is listed under Language support > Gemini on the Vertex AI page. 'freemium' is based on the Gemini API free tier, which was not re-checked here.
+
+- name: multilingual-e5-large-instruct
+  url: https://huggingface.co/intfloat/multilingual-e5-large-instruct
+  category: embeddings
+  description: Multilingual text embedding model that takes instructions, used for retrieval and similarity.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/intfloat/multilingual-e5-large-instruct
+  note: Arabic support comes from the card's language metadata and its Arabic MTEB results.
+
+- name: GTE Multilingual
+  url: https://huggingface.co/Alibaba-NLP/gte-multilingual-base
+  category: embeddings
+  description: Compact multilingual embedding model from Alibaba with dense and sparse output and long context.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Alibaba-NLP/gte-multilingual-base
+  note: Arabic comes from the card's language metadata.
+
+- name: GTE Multilingual Reranker
+  url: https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base
+  category: embeddings
+  description: Multilingual cross-encoder reranker from Alibaba that pairs with GTE embeddings.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base
+  note: Arabic comes from the card's language metadata.
+
+- name: Snowflake Arctic Embed L v2.0
+  url: https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0
+  category: embeddings
+  description: Multilingual retrieval embedding model from Snowflake that supports Matryoshka truncation.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0
+  note: Arabic comes from the card's language metadata.
+
+- name: jina-embeddings-v3
+  url: https://huggingface.co/jinaai/jina-embeddings-v3
+  category: embeddings
+  description: Multilingual embedding model with task-specific adapters; Arabic is one of its 30 tuned languages.
+  arabic: [msa]
+  license: CC-BY-NC-4.0
+  runs: both
+  cost: freemium
+  checked: 2026-12-10
+  source: https://huggingface.co/jinaai/jina-embeddings-v3
+  note: Weights are non-commercial; commercial use goes through the Jina API or AWS/Azure listings. API pricing not verified.
+
+- name: SILMA Embedding Matryoshka
+  url: https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1
+  category: embeddings
+  description: Arabic-English sentence embedding model built on AraBERT, with Matryoshka dimensions.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/silma-ai/silma-embedding-matryoshka-v0.1
+
+- name: Omartificial Arabic Semantic Embeddings
+  url: https://huggingface.co/collections/Omartificial-Intelligence-Space/arabic-semantic-embeddings-68bc7a40f4346a06c87dffd6
+  category: embeddings
+  description: Collection of Arabic embedding models (GATE-AraBert, Arabic-Triplet-Matryoshka, AraEuroBert) for search and RAG.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2
+  note: License checked on GATE-AraBert-v1 and Arabic-Triplet-Matryoshka-V2 (both Apache-2.0). Some newer members, such as Harrier-Arabic, have no license in their metadata.
+
+- name: GATE-Reranker-V1
+  url: https://huggingface.co/NAMAA-Space/GATE-Reranker-V1
+  category: embeddings
+  description: Arabic reranker fine-tuned from GATE-AraBert to reorder retrieved passages.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/NAMAA-Space/GATE-Reranker-V1
+  note: "Last updated 2025-04. Related hub: https://huggingface.co/collections/Omartificial-Intelligence-Space/arabic-re-ranking-hub-673eda97f626ca1212889998"
+
+- name: SA-Retrieval-Embeddings
+  url: https://huggingface.co/Omartificial-Intelligence-Space/SA-Retrieval-Embeddings-0.2B
+  category: embeddings
+  description: Small retrieval-tuned sentence embedding model for Saudi dialect Arabic.
+  arabic: [gulf]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Omartificial-Intelligence-Space/SA-Retrieval-Embeddings-0.2B
+  note: The source says 'Saudi Arabic'; mapped to gulf. Low download count (~150).
+
+- name: Cohere Embed
+  url: https://docs.cohere.com/docs/cohere-embed
+  category: embeddings
+  description: Hosted embedding API (Embed 5, v4, multilingual v3) whose supported-language list includes Arabic.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: paid
+  checked: 2026-12-10
+  source: https://docs.cohere.com/docs/cohere-embed
+  note: Cohere may offer trial keys; that was not verified here.
+
+- name: Cohere Rerank
+  url: https://docs.cohere.com/docs/rerank
+  category: embeddings
+  description: Hosted reranking API; Rerank 5 docs list Arabic among its focus languages.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: paid
+  checked: 2026-12-10
+  source: https://docs.cohere.com/docs/rerank
+  note: No free tier is mentioned on the docs page.
+
+- name: Tesseract
+  url: https://github.com/tesseract-ocr/tesseract
+  category: ocr
+  description: Open-source OCR engine with LSTM models, including an Arabic language model and an Arabic script model.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/tesseract-ocr/tessdata_best
+  note: Arabic support comes from ara.traineddata and script/Arabic.traineddata in tessdata_best; that repo was last updated 2024-03, while the engine repo is active (pushed 2026-12).
+
+- name: EasyOCR
+  url: https://github.com/JaidedAI/EasyOCR
+  category: ocr
+  description: Python OCR library covering 80+ languages, with Arabic in its Arabic-script recognition group.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/JaidedAI/EasyOCR/blob/master/easyocr/config.py
+  note: README lists Arabic among supported scripts; config.py has arabic_lang_list = ['ar','fa','ug','ur'].
+
+- name: PaddleOCR
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  category: ocr
+  description: OCR and document-parsing toolkit whose PP-OCRv5 release includes a dedicated Arabic-script recognition model.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version3.x/algorithm/PP-OCRv5/PP-OCRv5_multi_languages.en.md
+  note: arabic_PP-OCRv5_mobile_rec covers Arabic, Persian, Uyghur, Urdu, Pashto, Kurdish, Sindhi, Balochi and English (81.27% accuracy on their Arabic-script set).
+
+- name: Surya
+  url: https://github.com/datalab-to/surya
+  category: ocr
+  description: Document OCR toolkit with layout analysis, reading order and table recognition across 90+ languages.
+  arabic: [msa]
+  license: Apache-2.0 (code); modified OpenRAIL-M (weights)
+  runs: both
+  cost: freemium
+  checked: 2026-12-10
+  source: https://github.com/datalab-to/surya
+  note: The README benchmark lists Arabic at 46.0%, well below many other languages. Weights are free for research, personal use and startups under $5M; Datalab sells a hosted API and commercial licenses.
+
+- name: Kraken
+  url: https://github.com/mittagessen/kraken
+  category: ocr
+  description: OCR/HTR engine for historical and non-Latin scripts with right-to-left and BiDi support; backend of eScriptorium.
+  arabic: [msa, classical]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://zenodo.org/records/7050296
+  note: "Arabic comes from community models in the Zenodo OCR model repository: an OpenITI printed Arabic base model (CC0, 2022) and 'Agapet' HTR for Christian Arabic manuscripts (2024). eScriptorium (https://gitlab.com/scripta/escriptorium, MIT, active) is the web UI built on it."
+
+- name: Qari-OCR
+  url: https://huggingface.co/NAMAA-Space/Qari-OCR-0.4.0-VL-4B-Instruct
+  category: ocr
+  description: Arabic-only vision-language OCR models; v0.4 targets Islamic books and manuscripts, v0.3 keeps document layout.
+  arabic: [msa, classical]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/NAMAA-Space/Qari-OCR-0.4.0-VL-4B-Instruct
+  note: v0.4 (Qwen3-VL-4B, 2026-02) is tuned on printed Islamic texts and the card says it may be weaker on modern fonts and handwriting. v0.3 (Qwen2-VL-2B, https://huggingface.co/NAMAA-Space/Qari-OCR-v0.3-VL-2B-Instruct) supports diacritics, keeps HTML layout and has initial handwriting support.
+
+- name: Baseer-Nakba HTR
+  url: https://huggingface.co/Misraj/Baseer__Nakba
+  category: ocr
+  description: 3B vision-language model for handwritten text recognition on historical Arabic manuscripts.
+  arabic: [msa, classical]
+  license: CC-BY-NC-SA-4.0
+  runs: both
+  cost: freemium
+  checked: 2026-12-10
+  source: https://huggingface.co/Misraj/Baseer__Nakba
+  note: Built for the NAKBA NLP 2026 HTR shared task. Non-commercial weights. The vendor's general document model, Baseer, is offered as a service at baseerocr.com; its pricing was not verified. The card says 'historical manuscripts' and does not say 'classical' by name.
+
+- name: Azure AI Document Intelligence
+  url: https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/language-support/ocr
+  category: ocr
+  description: Cloud document-analysis service whose Read and Layout models extract printed and handwritten Arabic.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/language-support/ocr
+  note: Arabic handwriting is listed for v4.0 only (not v3.1). Disconnected containers exist for approved customers. Free tier (F0) not re-checked on the pricing page.
+
+- name: Google Cloud Vision API
+  url: https://docs.cloud.google.com/vision/docs/languages
+  category: ocr
+  description: Cloud image-analysis API with text and document text detection that lists Arabic among supported OCR languages.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.cloud.google.com/vision/docs/languages
+  note: Listed as Arabic (ar, Modern Standard). Arabic is not in the handwriting scripts table. Per the pricing page, the first 1,000 units each month are free.
+
+- name: Amazon Textract
+  url: https://docs.aws.amazon.com/textract/latest/dg/supported-languages.html
+  category: ocr
+  description: Cloud document text, table and layout extraction service; Arabic covers text detection and layout.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.aws.amazon.com/textract/latest/dg/supported-languages.html
+  note: Arabic is in Category 3 only (DetectDocumentText, Tables, Signatures, Layout). Forms, Queries, AnalyzeExpense and AnalyzeID are English or 6 Latin languages. Free tier depends on AWS Free Tier.
+
+- name: NLLB-200
+  url: https://huggingface.co/facebook/nllb-200-distilled-600M
+  category: translation
+  description: Meta's 200-language translation model family that includes MSA and several regional Arabic varieties.
+  arabic: [msa, egyptian, levantine, gulf, iraqi, maghrebi]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/facebook/nllb-200-distilled-600M
+  note: "Language codes on the card: arb, arz, apc, ajp, ars (Najdi), acm (Mesopotamian), acq (Ta'izzi-Adeni), aeb (Tunisian), ary (Moroccan). Non-commercial license. Weights last updated 2023-24; the fairseq repo is archived, but the models still load in transformers. Sizes: 600M distilled to 3.3B."
+
+- name: MADLAD-400 MT
+  url: https://huggingface.co/google/madlad400-3b-mt
+  category: translation
+  description: Google T5-based translation models covering 400+ languages, including Arabic, in 3B to 10B sizes.
+  arabic: [msa]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/google/madlad400-3b-mt
+  note: Arabic is tagged 'ar' only. Weights last updated 2023-11 (3B) and 2024-04 (10B).
+
+- name: OPUS-MT Arabic models
+  url: https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-ar-en
+  category: translation
+  description: Compact Marian models from the University of Helsinki for Arabic-English in both directions.
+  arabic: [msa, gulf, egyptian]
+  license: CC-BY-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-ar-en
+  note: "ar-en sources: afb (Gulf), ara, arz (Egyptian). en-ar (https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-ar) targets ara and afb. The tc-big weights are CC-BY-4.0; older opus-mt-ar-en/en-ar are Apache-2.0. Weights date from 2023; the Opus-MT repo (MIT) is still maintained."
+
+- name: SeamlessM4T v2
+  url: https://huggingface.co/facebook/seamless-m4t-v2-large
+  category: translation
+  description: Meta model for speech recognition and for speech and text translation across about 100 languages.
+  arabic: [msa, egyptian, maghrebi]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/facebook/seamless-m4t-v2-large
+  note: "arb: speech and text in and out. arz (Egyptian) and ary (Moroccan): speech or text input, text output only. Non-commercial license."
+
+- name: TranslateGemma
+  url: https://huggingface.co/google/translategemma-4b-it
+  category: translation
+  description: Gemma 3-based open translation models in 4B, 12B and 27B sizes, evaluated on 55 languages.
+  arabic: [msa, egyptian, levantine, maghrebi, sudanese]
+  license: Gemma Terms of Use
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://arxiv.org/abs/2601.09012
+  note: "The HF repo is gated (accept the Gemma Terms of Use). Arabic varieties come from the technical report's SFT language tables: ar, ar-EG, ar-MA, apc, aeb, ayl (Libyan), apd (Sudanese). Google says extended-language quality is not yet fully evaluated."
+
+- name: Argos Translate
+  url: https://github.com/argosopentech/argos-translate
+  category: translation
+  description: Offline Python translation library using OpenNMT models, with Arabic-English and English-Arabic packages.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/argosopentech/argospm-index/blob/main/index.json
+  note: The package index has ar->en and en->ar (v1.0). Other pairs pivot through English. Model packages may have their own licenses.
+
+- name: LibreTranslate
+  url: https://github.com/LibreTranslate/LibreTranslate
+  category: translation
+  description: Self-hostable translation API server built on Argos Translate, with Arabic among its languages.
+  arabic: [msa]
+  license: AGPL-3.0
+  runs: both
+  cost: freemium
+  checked: 2026-12-10
+  source: https://libretranslate.com/languages
+  note: The /languages endpoint lists ar with about 50 targets. Self-hosting is free; the hosted API at portal.libretranslate.com needs a paid key.
+
+- name: Google Cloud Translation
+  url: https://docs.cloud.google.com/translate/docs/languages
+  category: translation
+  description: Cloud translation API offering NMT and a Translation LLM model, with Arabic and Saudi Arabic locales.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.cloud.google.com/translate/docs/languages
+  note: Translation LLM lists ar and ar-SA; NMT lists ar, plus Arabic romanization and transliteration on the Advanced API. No dialect codes. Per the pricing page, the first 500,000 characters per month are free.
+
+- name: DeepL API
+  url: https://developers.deepl.com/docs/getting-started/supported-languages
+  category: translation
+  description: Commercial translation API with Arabic (AR) supported for translation, glossaries and tag handling.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://developers.deepl.com/docs/getting-started/supported-languages
+  note: "The language data lists AR: translation true, glossaries true, textImprovement false. No variants. A free API tier exists (api-free.deepl.com)."
+
+- name: Azure AI Translator
+  url: https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support
+  category: translation
+  description: Microsoft cloud text and document translation service with Arabic, custom models, containers and transliteration.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support
+  note: Arabic (ar) supports cloud, containers, Custom Translator, LLM translation, scanned-PDF document translation, and Arabic-Latin transliteration. Containers need approval. Free F0 tier not re-checked on the pricing page.
+
+- name: Whisper
+  url: https://github.com/openai/whisper
+  category: speech-to-text
+  description: Open multilingual speech recognition and translation model from OpenAI with Arabic among its languages.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/openai/whisper/blob/main/whisper/tokenizer.py
+  note: Arabic listed only as 'arabic' in the tokenizer language list; no dialect claims. large-v3 weights on HF are Apache-2.0, turbo MIT.
+
+- name: Omnilingual ASR
+  url: https://github.com/facebookresearch/omnilingual-asr
+  category: speech-to-text
+  description: Meta speech recognition models for 1,600+ languages, including many separately coded Arabic varieties.
+  arabic: [msa, egyptian, levantine, gulf, iraqi, maghrebi, sudanese]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/facebookresearch/omnilingual-asr/blob/main/src/omnilingual_asr/models/wav2vec2_llama/lang_ids.py
+  note: "Dialects inferred from ISO codes in lang_ids.py: arb, arz, apc, afb/ars/acw, acm, ary/arq/aeb/ayl, apd. Last push 2025-12-30. Supersedes MMS ASR from the same team."
+
+- name: NVIDIA FastConformer Arabic
+  url: https://huggingface.co/nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0
+  category: speech-to-text
+  description: NeMo Arabic speech recognition model that outputs text with punctuation and diacritics.
+  arabic: [msa, classical]
+  license: CC-BY-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/nvidia/stt_ar_fastconformer_hybrid_large_pcd_v1.0
+  note: Card says 'Arabic' and warns of poor performance on dialectal speech; 'classical' based on Quran recitation (EveryAyah, 390h) in training data. Card states commercial use allowed. Runs on NVIDIA NeMo (repo now NVIDIA-NeMo/Speech).
+
+- name: ArTST
+  url: https://github.com/mbzuai-nlp/ArTST
+  category: speech-to-text
+  description: MBZUAI Arabic speech model on SpeechT5 with fine-tuned ASR checkpoints for MSA and 17 dialects.
+  arabic: [msa, multi-dialect]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/MBZUAI/ArTSTv2
+  note: GitHub repo has no license file; CC-BY-NC-4.0 is from the Hugging Face model cards. Repo last pushed 2025-07.
+
+- name: Vosk
+  url: https://github.com/alphacep/vosk-api
+  category: speech-to-text
+  description: Offline speech recognition toolkit with small Arabic and Tunisian Arabic models that run on CPU.
+  arabic: [msa, maghrebi]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://alphacephei.com/vosk/models
+  note: Models page lists Arabic (MGB-2, Apache-2.0; LinTO 1.3G model is AGPL) and Arabic Tunisian (Apache-2.0). Arabic MGB-2 model mapped to msa.
+
+- name: Cohere Transcribe Arabic
+  url: https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026
+  category: speech-to-text
+  description: 2B-parameter open ASR model for Arabic, Arabic dialects, English and Arabic-English code-switching.
+  arabic: [msa, multi-dialect]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026
+  note: Gated download (must accept sharing contact info on Hugging Face). Card does not name individual dialects.
+
+- name: Whisper large-v3-turbo Arabic Dialectal
+  url: https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2
+  category: speech-to-text
+  description: Fine-tune of OpenAI's turbo ASR model on a dialect-balanced set of 13 Arabic dialects, with per-dialect WER.
+  arabic: [gulf, egyptian, iraqi, levantine, maghrebi, sudanese, multi-dialect]
+  license: Apache-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2
+  note: Individual (non-organizational) author. Overall WER 0.33; Tunisian worst at 0.54. Outputs undiacritized text.
+
+- name: Google Cloud Speech-to-Text
+  url: https://cloud.google.com/speech-to-text
+  category: speech-to-text
+  description: Cloud transcription API with the Chirp 3 model and 19 Arabic regional locales.
+  arabic: [egyptian, gulf, levantine, maghrebi, iraqi]
+  license: Proprietary
+  runs: cloud
+  cost: paid
+  checked: 2026-12-10
+  source: https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages
+  note: "Locales: ar-DZ, BH, EG, IQ, IL, JO, KW, LB, MR, MA, OM, QA, SA, PS, SY, TN, AE, YE (+ ar-XA pseudo-accents). ar-IL, ar-MR, ar-YE not mapped. Free tier not confirmed on the pricing page."
+
+- name: Azure AI Speech (speech to text)
+  url: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt
+  category: speech-to-text
+  description: Microsoft speech recognition service with 18 Arabic regional locales for real-time and batch use.
+  arabic: [egyptian, gulf, levantine, maghrebi, iraqi]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt
+  note: "Locales: ar-AE, BH, DZ, EG, IL, IQ, JO, KW, LB, LY, MA, OM, PS, QA, SA, SY, TN, YE. ar-IL and ar-YE not mapped. Free F0 tier: 5 h/month real-time (pricing page)."
+
+- name: Amazon Transcribe
+  url: https://aws.amazon.com/transcribe/
+  category: speech-to-text
+  description: AWS speech recognition service with Modern Standard and Gulf Arabic for batch and streaming.
+  arabic: [msa, gulf]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html
+  note: ar-SA labelled 'Modern Standard', ar-AE labelled 'Gulf'. Free tier is 60 min/month for 12 months only.
+
+- name: ElevenLabs Scribe
+  url: https://elevenlabs.io/speech-to-text
+  category: speech-to-text
+  description: Transcription API (Scribe v2 and v3) covering 90+ languages including Arabic.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://elevenlabs.io/docs/overview/capabilities/speech-to-text
+  note: Docs list 'Arabic (ara)' without dialect detail. Free plan includes 4.5 h batch transcription.
+
+- name: Piper
+  url: https://github.com/OHF-Voice/piper1-gpl
+  category: text-to-speech
+  description: Offline neural TTS engine that runs on CPU and small devices, with an Arabic voice.
+  arabic: [msa]
+  license: GPL-3.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md
+  note: Original rhasspy/piper is archived; this OHF-Voice repo is the active one. Single Arabic voice ar_JO 'kareem' (low/medium); labelled ar_JO but no dialect stated, so mapped to msa. Voice dataset license deferred to its source (AliMokhammad/arabicttstrain).
+
+- name: Coqui TTS (Idiap fork) with XTTS-v2
+  url: https://github.com/idiap/coqui-ai-TTS
+  category: text-to-speech
+  description: Community-maintained successor of an abandoned TTS library; its XTTS-v2 model clones voices in Arabic.
+  arabic: [msa]
+  license: MPL-2.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://coqui-tts.readthedocs.io/en/latest/models/xtts.html
+  note: Coqui (company) shut down; original repo unmaintained since 2024. XTTS-v2 weights are under Coqui Public Model License (non-commercial) and have not changed since 2023.
+
+- name: MMS-TTS Arabic
+  url: https://huggingface.co/facebook/mms-tts-ara
+  category: text-to-speech
+  description: Meta VITS text-to-speech checkpoint for Arabic, usable through Hugging Face Transformers.
+  arabic: [msa]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/facebook/mms-tts-ara
+  note: Card says only 'Arabic (ara)'. Weights unchanged since 2023-09; non-commercial license.
+
+- name: ArTST TTS (ClArTTS)
+  url: https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar
+  category: text-to-speech
+  description: SpeechT5 model fine-tuned on the Classical Arabic ClArTTS corpus; accepts undiacritized text.
+  arabic: [classical]
+  license: CC-BY-NC-4.0
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar
+  note: Outputs 16 kHz audio; needs a speaker embedding and the SpeechT5 HiFi-GAN vocoder.
+
+- name: tts_arabic
+  url: https://github.com/nipponjo/tts_arabic
+  category: text-to-speech
+  description: Python library of ONNX Arabic TTS models (FastPitch, MixerTTS) with built-in diacritization for plain text.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/nipponjo/tts_arabic
+  note: MIT covers code only; multi-speaker weights mix CC-BY-4.0 and CPML voices and are non-commercial; phonetiser is CC-BY-NC-4.0. Variety not stated.
+
+- name: Fish Audio S2 Pro
+  url: https://huggingface.co/fishaudio/s2-pro
+  category: text-to-speech
+  description: Open-weight multilingual TTS and voice cloning model that lists Arabic as a Tier 2 language.
+  arabic: [msa]
+  license: Fish Audio Research License
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://huggingface.co/fishaudio/s2-pro
+  note: "Free for research and non-commercial use; commercial use needs a separate license from Fish Audio. Code: github.com/fishaudio/fish-speech."
+
+- name: Azure AI Speech (text to speech)
+  url: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts
+  category: text-to-speech
+  description: Microsoft neural voices for 16 Arabic regional locales, with SSML control.
+  arabic: [egyptian, gulf, levantine, maghrebi, iraqi]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts
+  note: "Locales: ar-AE, BH, DZ, EG, IQ, JO, KW, LB, LY, MA, OM, QA, SA, SY, TN, YE; ar-YE not mapped. Free F0 tier: 0.5M neural characters/month."
+
+- name: Google Cloud Text-to-Speech
+  url: https://cloud.google.com/text-to-speech
+  category: text-to-speech
+  description: Cloud speech synthesis API with Modern Standard Arabic voices in Standard, WaveNet and Chirp 3 HD types.
+  arabic: [msa]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types
+  note: Only ar-XA (Modern Standard Arabic) listed. Pricing page mentions free characters per month.
+
+- name: Amazon Polly
+  url: https://aws.amazon.com/polly/
+  category: text-to-speech
+  description: AWS text-to-speech service with a standard Arabic voice and neural Gulf Arabic voices.
+  arabic: [msa, gulf]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://docs.aws.amazon.com/polly/latest/dg/available-voices.html
+  note: "arb: Zeina (standard only). ar-AE 'Arabic (Gulf)': Hala, Zayd (neural). Neural free tier lasts 12 months."
+
+- name: ElevenLabs Text to Speech
+  url: https://elevenlabs.io/text-to-speech
+  category: text-to-speech
+  description: Speech synthesis and voice cloning API; v4, v3, Multilingual v2 and Flash v2.5 models support Arabic.
+  arabic: [msa, gulf]
+  license: Proprietary
+  runs: cloud
+  cost: freemium
+  checked: 2026-12-10
+  source: https://elevenlabs.io/docs/overview/models
+  note: "Multilingual v2 lists 'Arabic (Saudi Arabia, UAE)', mapped to gulf; other models list only 'Arabic (ar)'. Free plan: 10k characters."
+
+- name: arabic-kit
+  category: libraries
+  description: JavaScript and PHP library for amounts in words, Arabic text cleanup, Hijri dates, and Levant and Gulf phone and IBAN checks, with an MCP server.
+  arabic: [msa]
+  license: MIT
+  runs: local
+  cost: free
+  checked: 2026-12-10
+  source: https://github.com/malik7mb7
+  by_maintainer: true
+  status: coming-soon
+  note: Not published yet. Planned npm name @malik7mb7/arabic-kit. Add url when the repository is public.

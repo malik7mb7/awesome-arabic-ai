@@ -1,0 +1,103 @@
+name: Add a tool
+description: Suggest a model, dataset, service or library that works in Arabic.
+title: "Add: "
+labels: [new entry]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every entry is checked by hand on the project's own page before it is added, so please link to primary sources (the project's repository, model card or official docs), not to news or blog posts. Paid placements and affiliate links are not accepted.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: "Jais"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the project
+      description: The repository, model card or official product page.
+      placeholder: "https://huggingface.co/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Large Language Models
+        - Embeddings and Search
+        - OCR
+        - Speech to Text
+        - Text to Speech
+        - Translation
+        - Datasets
+        - Benchmarks
+        - Libraries and Tools
+        - MCP Servers
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-sentence description
+      description: What it is, in plain words. Start with a capital letter and end with a period.
+      placeholder: "Arabic-English chat model in sizes from 590M to 70B parameters."
+    validations:
+      required: true
+  - type: checkboxes
+    id: arabic
+    attributes:
+      label: Arabic support stated by the project
+      description: Tick only what the project's own page says.
+      options:
+        - label: Modern Standard Arabic (MSA)
+        - label: Classical Arabic
+        - label: Egyptian
+        - label: Levantine
+        - label: Gulf
+        - label: Iraqi
+        - label: Maghrebi
+        - label: Sudanese
+        - label: Dialects, without naming which
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: "Apache-2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: runs
+    attributes:
+      label: Where does it run?
+      options:
+        - Offline, on your own machine
+        - Cloud API only
+        - Both
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost
+      options:
+        - Free
+        - Free tier, then paid
+        - Paid
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source for the Arabic support and the license
+      description: The page where you saw these facts.
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Your experience with it (optional)
+      description: Have you used it for Arabic? How well did it work?
