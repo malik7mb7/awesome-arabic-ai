@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. Every entry is checked by hand on the project's own page before it is added, so please link to primary sources (the project's repository, model card or official docs), not to news or blog posts. Paid placements and affiliate links are not accepted.
+        Thank you. Every entry is checked by hand on a public source, usually the project's own page, before it is added, so please link to primary sources (the project's repository, model card or official docs), not to news or blog posts. Paid placements and affiliate links are not accepted.
   - type: input
     id: name
     attributes:

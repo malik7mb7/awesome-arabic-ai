@@ -2,7 +2,7 @@
 
 All 108 entries of [the list](README.md#readme) side by side. This file is generated from [data/entries.yaml](data/entries.yaml) by `npm run build`; do not edit it by hand.
 
-**Runs** says whether you can run the tool on your own machine (offline) or only through a hosted API. **Checked** is the date someone last confirmed the facts on the project's own page.
+**Runs** says whether you can run the tool on your own machine (offline) or only through a hosted API. **Checked** is the date someone last confirmed the facts on a public source, usually the project's own page.
 
 ## Large Language Models
 

@@ -60,7 +60,7 @@ test("parseEntries reads a list of flat maps", () => {
 });
 
 test("parseEntries handles quotes, booleans, empty lists, CRLF and a BOM", () => {
-  const text = '﻿- name: "A # b"\r\n  by_maintainer: true\r\n  note: \'it\'\'s\'\r\n  arabic: []\r\n';
+  const text = '\uFEFF- name: "A # b"\r\n  by_maintainer: true\r\n  note: \'it\'\'s\'\r\n  arabic: []\r\n';
   const [e] = parseEntries(text);
   assert.equal(e.name, "A # b");
   assert.equal(e.by_maintainer, true);
@@ -300,5 +300,24 @@ test("second review: control and bidi override characters in text fields are ref
     const value = key === "description" ? "Chat model \u202Efor Arabic." : `Tool\u202E${key}`;
     const problems = validateEntries([entry({ [key]: value })], TODAY);
     assert.ok(problems.some((p) => p.includes("invisible")), `${key}: ${problems}`);
+  }
+});
+
+test("the table, the issue form and the release checklist use the README's wording about sources", () => {
+  const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+  const wording = "a public source, usually the project's own page";
+  assert.ok(renderTable([entry()]).includes(`last confirmed the facts on ${wording}`));
+  for (const file of ["README.md", "TABLE.md", "docs/RELEASE-CHECKLIST.md", ".github/ISSUE_TEMPLATE/add-tool.yml"]) {
+    const text = readFileSync(join(root, file), "utf8");
+    assert.ok(text.includes(wording), file);
+  }
+  const contributing = readFileSync(join(root, "CONTRIBUTING.md"), "utf8");
+  assert.doesNotMatch(contributing, /A private note/);
+});
+
+test("scripts hold no literal invisible or direction characters", () => {
+  const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+  for (const file of ["scripts/lib.mjs", "scripts/lib.test.mjs", "scripts/build.mjs", "scripts/check-fields.mjs", "scripts/check-links.mjs"]) {
+    assert.doesNotMatch(readFileSync(join(root, file), "utf8"), /[\u200B-\u200F\u202A-\u202E\u2060-\u2069\uFEFF]/, file);
   }
 });

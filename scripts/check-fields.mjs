@@ -43,7 +43,20 @@ function isMain() {
   }
 }
 
-if (isMain()) {
-  const [file] = process.argv.slice(2);
-  process.exitCode = checkFields(file ? { file: resolve(file) } : {});
+export const USAGE = "Usage: node scripts/check-fields.mjs [file]\nChecks data/entries.yaml (or the given file). Exit codes: 0 complete, 1 problems found, 2 wrong usage or file not found.";
+
+/** Command line: an optional file name, or --help. Returns the exit code. */
+export function main(args, out = console) {
+  if (args.length === 1 && (args[0] === "--help" || args[0] === "-h")) {
+    out.log(USAGE);
+    return 0;
+  }
+  const option = args.find((a) => a.startsWith("-"));
+  if (option || args.length > 1) {
+    out.error(`${option ? `Unknown option: ${option}` : "Give at most one file."}\n${USAGE}`);
+    return 2;
+  }
+  return checkFields(args[0] ? { file: resolve(args[0]) } : {}, out);
 }
+
+if (isMain()) process.exitCode = main(process.argv.slice(2));

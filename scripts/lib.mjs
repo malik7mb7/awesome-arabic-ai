@@ -81,7 +81,7 @@ function scalar(raw, lineNo) {
 export function parseEntries(text) {
   const entries = [];
   let current = null;
-  const lines = text.replace(/^﻿/, "").split(/\r?\n/);
+  const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/);
   lines.forEach((line, i) => {
     const lineNo = i + 1;
     if (/^\s*(#.*)?$/.test(line)) return;
@@ -271,7 +271,7 @@ export function renderTable(entries) {
     "",
     `All ${total} entries of [the list](README.md#readme) side by side. This file is generated from [data/entries.yaml](data/entries.yaml) by \`npm run build\`; do not edit it by hand.`,
     "",
-    "**Runs** says whether you can run the tool on your own machine (offline) or only through a hosted API. **Checked** is the date someone last confirmed the facts on the project's own page.",
+    "**Runs** says whether you can run the tool on your own machine (offline) or only through a hosted API. **Checked** is the date someone last confirmed the facts on a public source, usually the project's own page.",
   ];
   for (const g of groups) {
     out.push("", `## ${g.title}`, "", "| Name | Arabic | License | Runs | Cost | Checked |", "| --- | --- | --- | --- | --- | --- |");

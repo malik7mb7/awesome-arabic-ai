@@ -257,3 +257,26 @@ test("second review: a redirect loop ends as a warning", async () => {
   assert.equal(r.state, "warn");
   assert.match(r.detail, /redirect/i);
 });
+
+test("check-fields: --help prints the usage, other options are usage errors", async () => {
+  const { main } = await import("./check-fields.mjs");
+  for (const flag of ["--help", "-h"]) {
+    const out = quiet();
+    assert.equal(main([flag], out), 0, flag);
+    assert.match(out.logs.join("\n"), /^Usage: node scripts\/check-fields\.mjs \[file\]/);
+    assert.deepEqual(out.errors, []);
+  }
+  const bad = quiet();
+  assert.equal(main(["--wat"], bad), 2);
+  assert.match(bad.errors.join("\n"), /Unknown option: --wat/);
+  assert.doesNotMatch(bad.errors.join("\n"), /File not found/);
+  const two = quiet();
+  assert.equal(main(["a.yaml", "b.yaml"], two), 2);
+  const root = project();
+  try {
+    const ok = quiet();
+    assert.equal(main([join(root, "data", "entries.yaml")], ok), 0);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

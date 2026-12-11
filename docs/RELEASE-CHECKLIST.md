@@ -8,11 +8,11 @@ Go through this list before you publish the list or tag a release.
 - [ ] `npm run check:fields` passes.
 - [ ] `npm run build:check` passes (README.md and TABLE.md match data/entries.yaml).
 - [ ] `npm run check:links` reports no dead links. Look at the warnings by hand.
-- [ ] CI passes on GitHub (Linux and Windows).
+- [ ] CI passes on GitHub (Linux, Windows and macOS).
 
 ## The list
 
-- [ ] Every entry was checked on the project's own page, and its `checked` date is current.
+- [ ] Every entry was checked on a public source, usually the project's own page, and its `checked` date is current.
 - [ ] No archived or deprecated project is listed.
 - [ ] Entries marked `status: coming-soon` are either published now (add their `url` and remove the status) or still clearly marked.
 - [ ] No affiliate, tracking or paid links.
@@ -42,7 +42,7 @@ Check the current rules at <https://github.com/sindresorhus/awesome/blob/main/pu
 
 ## GitHub settings
 
-- [ ] Description: `Checked list of AI tools that work in Arabic: LLMs, embeddings, OCR, speech, translation, datasets and libraries, with dialect, license and offline facts.`
+- [ ] Description (the same as `package.json`): `A checked list of AI tools that work in Arabic, for builders: models, OCR, speech, embeddings, datasets and libraries, with dialect support, license and offline use.`
 - [ ] Topics: `awesome`, `awesome-list`, `arabic`, `arabic-nlp`, `arabic-language`, `nlp`, `llm`, `machine-learning`, `artificial-intelligence`, `speech-recognition`, `text-to-speech`, `ocr`, `machine-translation`, `embeddings`, `datasets`, `mcp`, `dialects`.
 - [ ] Private vulnerability reporting is on (Settings, then Security, then Private vulnerability reporting).
 - [ ] Issues are on, with the labels `new entry` and `fix entry` (the issue forms and the monthly link check use them).

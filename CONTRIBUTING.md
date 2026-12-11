@@ -58,7 +58,7 @@ The list lives in [data/entries.yaml](data/entries.yaml). `README.md` and `TABLE
 | `source` | yes | The `https://` page where you saw the Arabic support and the license. |
 | `by_maintainer` | no | `true` for tools made by the maintainer of this list. They are marked in the README. |
 | `status` | no | `coming-soon` for a tool that is not published yet. Only such an entry may leave out `url`. |
-| `note` | no | A private note for maintainers. It is not shown in the README. |
+| `note` | no | A note for maintainers. It is not shown in the README, but the data file is public. |
 
 The data file uses a small part of YAML: one `- name:` line starts an entry, the other keys are indented by two spaces, lists are written `[a, b]`, and text that contains ` #` or `: `, or starts with a special character, goes in double quotes.
 
