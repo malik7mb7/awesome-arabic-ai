@@ -187,7 +187,7 @@ Model Context Protocol servers with Arabic tools or content.
 
 ## Contributing
 
-To suggest a tool, open an issue with the [Add a tool](https://github.com/malik7mb7/awesome-arabic-ai/issues/new?template=add-tool.yml) form. To add or fix an entry yourself, edit [data/entries.yaml](data/entries.yaml) and open a pull request. The list in this README is generated from that file, so do not edit the list here by hand. [CONTRIBUTING.md](CONTRIBUTING.md) gives the rules for an entry and every allowed field value.
+To suggest a tool, open an issue with the [Add a tool](https://github.com/malik7mb7/awesome-arabic-ai/issues/new?template=add-tool.yml) form. To add or fix an entry yourself, edit `data/entries.yaml` and open a pull request. The list in this README is generated from that file, so do not edit the list here by hand. [CONTRIBUTING.md](CONTRIBUTING.md) gives the rules for an entry and every allowed field value.
 
 ### Quick start
 
