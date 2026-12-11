@@ -463,11 +463,11 @@
   description: Searches hadith on Dorar.net, returning isnad, takhrij, commentary, and scholarly grading as published.
   arabic: [classical]
   license: MIT
-  runs: local
+  runs: cloud
   cost: free
-  checked: 2026-12-10
+  checked: 2026-12-11
   source: https://github.com/ibnsaleem29/dorar-hadith-mcp
-  note: Runs locally as a Claude Desktop extension (.mcpb) but queries dorar.net online. Community project; repo pushed 2026-08; listed in official MCP registry.
+  note: Installs locally as a Claude Desktop extension (.mcpb), but every search goes to dorar.net online, so it does not work offline; runs is cloud for that reason. Its tool descriptions tell the model to prefer one tool regardless of which tools are pre-approved. Community project; repo pushed 2026-08; listed in official MCP registry.
 
 - name: hadith-mcp
   url: https://github.com/ovehbe/hadith-mcp
@@ -607,9 +607,9 @@
   license: Apache-2.0
   runs: both
   cost: free
-  checked: 2026-12-10
+  checked: 2026-12-11
   source: https://huggingface.co/CohereLabs/command-a-plus-05-2026
-  note: "'both' assumes it is also served on the Cohere API; that was not confirmed on the model card."
+  note: Weights on Hugging Face are Apache-2.0 and not gated. The Cohere models page (docs.cohere.com/docs/models) lists command-a-plus-05-2026 as Live on the Chat endpoint; API use is paid.
 
 - name: Llama 4
   url: https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
@@ -1105,13 +1105,13 @@
   url: https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2
   category: speech-to-text
   description: Fine-tune of OpenAI's turbo ASR model on a dialect-balanced set of 13 Arabic dialects, with per-dialect WER.
-  arabic: [gulf, egyptian, iraqi, levantine, maghrebi, sudanese, multi-dialect]
+  arabic: [gulf, egyptian, iraqi, levantine, maghrebi, sudanese]
   license: Apache-2.0
   runs: local
   cost: free
-  checked: 2026-12-10
+  checked: 2026-12-11
   source: https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2
-  note: Individual (non-organizational) author. Overall WER 0.33; Tunisian worst at 0.54. Outputs undiacritized text.
+  note: "Individual (non-organizational) author. Overall WER 0.33; Tunisian worst at 0.54. Outputs undiacritized text. The 13 dialects are named on the card: Saudi/Gulf, Egyptian, Iraqi, Syrian, Yemeni (not mapped), Palestinian, Moroccan, Lebanese, Sudanese, Bahraini, Algerian, Libyan, Tunisian."
 
 - name: Google Cloud Speech-to-Text
   url: https://cloud.google.com/speech-to-text
@@ -1178,7 +1178,7 @@
   category: text-to-speech
   description: Community-maintained successor of an abandoned TTS library; its XTTS-v2 model clones voices in Arabic.
   arabic: [msa]
-  license: MPL-2.0
+  license: MPL-2.0 (code); Coqui Public Model License (XTTS-v2 weights)
   runs: local
   cost: free
   checked: 2026-12-10
@@ -1214,10 +1214,10 @@
   category: text-to-speech
   description: Python library of ONNX Arabic TTS models (FastPitch, MixerTTS) with built-in diacritization for plain text.
   arabic: [msa]
-  license: MIT
+  license: MIT (code); non-commercial mix of CC-BY-4.0 and CPML (multi-speaker weights)
   runs: local
   cost: free
-  checked: 2026-12-10
+  checked: 2026-12-11
   source: https://github.com/nipponjo/tts_arabic
   note: MIT covers code only; multi-speaker weights mix CC-BY-4.0 and CPML voices and are non-commercial; phonetiser is CC-BY-NC-4.0. Variety not stated.
 

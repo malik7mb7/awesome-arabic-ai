@@ -115,7 +115,8 @@ function httpsUrl(s) {
     const u = new URL(s);
     if (!u.hostname || u.username || u.password) return false;
     // Characters that would break a Markdown link target, and unbalanced parentheses.
-    if (/[\s<>"`\\[\]]/.test(s)) return false;
+    // "|" would also split a row of TABLE.md.
+    if (/[\s<>"`\\[\]|]/.test(s)) return false;
     let depth = 0;
     for (const c of s) {
       if (c === "(") depth++;
@@ -155,6 +156,7 @@ export function validateEntries(entries, options = {}) {
     }
     for (const key of ["name", "description", "license", "note"]) {
       if (e[key] !== undefined && typeof e[key] !== "string") bad(`"${key}" must be text`);
+      else if (typeof e[key] === "string" && INVISIBLE.test(e[key])) bad(`"${key}" must not contain invisible control or bidi characters`);
     }
     if (typeof e.name === "string" && e.name) {
       if (e.name !== e.name.trim() || /[[\]\n|\\*<>`]/.test(e.name)) bad('"name" must not contain [ ] | \\ * < > ` or extra spaces');
@@ -177,18 +179,20 @@ export function validateEntries(entries, options = {}) {
       else {
         for (const a of e.arabic) if (!Object.hasOwn(ARABIC, a)) bad(`unknown Arabic variety "${a}" (use: ${Object.keys(ARABIC).join(", ")})`);
         if (new Set(e.arabic).size !== e.arabic.length) bad('"arabic" lists a variety twice');
+        const named = e.arabic.filter((a) => a !== "msa" && a !== "classical" && a !== "multi-dialect");
+        if (e.arabic.includes("multi-dialect") && named.length) bad('"arabic" lists named dialects, so it must not also list multi-dialect (dialects not named)');
       }
     }
     if (typeof e.license === "string" && /[|\n\\<>`[\]]/.test(e.license)) bad('"license" must not contain | \\ < > ` [ ]');
-    if (e.runs !== undefined && !Object.hasOwn(RUNS, e.runs)) bad(`"runs" must be one of: ${Object.keys(RUNS).join(", ")}`);
-    if (e.cost !== undefined && !Object.hasOwn(COST, e.cost)) bad(`"cost" must be one of: ${Object.keys(COST).join(", ")}`);
+    if (e.runs !== undefined && !oneOf(RUNS, e.runs)) bad(`"runs" must be one of: ${Object.keys(RUNS).join(", ")}`);
+    if (e.cost !== undefined && !oneOf(COST, e.cost)) bad(`"cost" must be one of: ${Object.keys(COST).join(", ")}`);
     if (e.checked !== undefined) {
       if (!validDate(e.checked)) bad('"checked" must be a real date written YYYY-MM-DD');
       else if (e.checked > latest) bad(`"checked" (${e.checked}) is in the future`);
     }
     if (e.source !== undefined && !httpsUrl(e.source)) bad('"source" must be an https:// URL');
     if (e.by_maintainer !== undefined && typeof e.by_maintainer !== "boolean") bad('"by_maintainer" must be true or false');
-    if (e.status !== undefined && !Object.hasOwn(STATUS, e.status)) bad(`"status" must be one of: ${Object.keys(STATUS).join(", ")}`);
+    if (e.status !== undefined && !oneOf(STATUS, e.status)) bad(`"status" must be one of: ${Object.keys(STATUS).join(", ")}`);
     if (e.url === undefined || e.url === "") {
       if (e.status !== "coming-soon") bad('missing "url" (only an entry with status: coming-soon may leave it out)');
     } else if (!httpsUrl(e.url)) bad('"url" must be an https:// URL');
@@ -200,6 +204,12 @@ export function validateEntries(entries, options = {}) {
   }
   return problems;
 }
+
+/** Hidden characters: controls, and the bidi overrides and isolates that can reorder what a reader sees. */
+const INVISIBLE = /[\p{Cc}\u200E\u200F\u202A-\u202E\u2066-\u2069]/u;
+
+/** True when v is a string that is an own key of the table (not a list that converts to one). */
+const oneOf = (table, v) => typeof v === "string" && Object.hasOwn(table, v);
 
 const byName = (a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" });
 

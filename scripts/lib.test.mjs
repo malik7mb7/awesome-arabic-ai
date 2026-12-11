@@ -272,3 +272,33 @@ test("the issue form lists exactly the categories of the list", () => {
   const options = [...block.matchAll(/^ {8}- (.+)$/gm)].map((m) => m[1].trim());
   assert.deepEqual(options, CATEGORIES.map((c) => c.title));
 });
+
+test("second review: a list or other non-text value for runs, cost or status is refused", () => {
+  for (const key of ["runs", "cost"]) {
+    const value = key === "runs" ? ["local"] : ["free"];
+    const problems = validateEntries([entry({ [key]: value })], TODAY);
+    assert.ok(problems.some((p) => p.includes(`"${key}" must be one of`)), `${key}: ${problems}`);
+  }
+  const status = validateEntries([entry({ status: ["coming-soon"] })], TODAY);
+  assert.ok(status.some((p) => p.includes('"status" must be one of')), String(status));
+});
+
+test("second review: a | in a url or source is refused, since it would split a table row", () => {
+  const problems = validateEntries([entry({ url: "https://example.com/a|b", source: "https://example.com/c|d" })], TODAY);
+  assert.ok(problems.some((p) => p.includes('"url" must be an https:// URL')), String(problems));
+  assert.ok(problems.some((p) => p.includes('"source" must be an https:// URL')), String(problems));
+});
+
+test("second review: dialects (not named) cannot sit next to named dialects", () => {
+  const mixed = validateEntries([entry({ arabic: ["gulf", "multi-dialect"] })], TODAY);
+  assert.ok(mixed.some((p) => p.includes("multi-dialect")), String(mixed));
+  assert.deepEqual(validateEntries([entry({ arabic: ["msa", "classical", "multi-dialect"] })], TODAY), []);
+});
+
+test("second review: control and bidi override characters in text fields are refused", () => {
+  for (const key of ["name", "description", "license"]) {
+    const value = key === "description" ? "Chat model \u202Efor Arabic." : `Tool\u202E${key}`;
+    const problems = validateEntries([entry({ [key]: value })], TODAY);
+    assert.ok(problems.some((p) => p.includes("invisible")), `${key}: ${problems}`);
+  }
+});

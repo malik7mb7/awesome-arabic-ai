@@ -12,7 +12,7 @@ All 108 entries of [the list](README.md#readme) side by side. This file is gener
 | [Atlas-Chat](https://huggingface.co/collections/MBZUAI-Paris/atlas-chat-683dd342aa81b037f8a1056e) | Maghrebi | Gemma Terms of Use | offline | free | [2026-12-10](https://huggingface.co/MBZUAI-Paris/Atlas-Chat-9B) |
 | [Aya Expanse](https://huggingface.co/collections/CohereLabs/cohere-labs-aya-expanse-671a83d6b2c07c692beab3c3) | MSA | CC-BY-NC-4.0 | offline | free | [2026-12-10](https://huggingface.co/CohereLabs/aya-expanse-8b) |
 | [Claude](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) | MSA | Proprietary | cloud API | paid | [2026-12-10](https://platform.claude.com/docs/en/build-with-claude/multilingual-support) |
-| [Command A Plus](https://huggingface.co/collections/CohereLabs/command-a-plus-6a0dc78aa5ef8d6cb05efbf9) | MSA | Apache-2.0 | offline or cloud API | free | [2026-12-10](https://huggingface.co/CohereLabs/command-a-plus-05-2026) |
+| [Command A Plus](https://huggingface.co/collections/CohereLabs/command-a-plus-6a0dc78aa5ef8d6cb05efbf9) | MSA | Apache-2.0 | offline or cloud API | free | [2026-12-11](https://huggingface.co/CohereLabs/command-a-plus-05-2026) |
 | [Command R7B Arabic](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) | MSA | CC-BY-NC-4.0 | offline | free | [2026-12-10](https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025) |
 | [Falcon-H1](https://huggingface.co/collections/tiiuae/falcon-h1-6819f2795bc406da60fab8df) | MSA | Falcon LLM License | offline | free | [2026-12-10](https://huggingface.co/tiiuae/Falcon-H1-7B-Instruct) |
 | [Fanar](https://huggingface.co/collections/QCRI/fanar-20-69c3e6bfe1e4876d9f391a47) | MSA, Gulf, Levantine, Egyptian | Apache-2.0 | offline or cloud API | free | [2026-12-10](https://huggingface.co/QCRI/Fanar-2-27B-Instruct) |
@@ -69,7 +69,7 @@ All 108 entries of [the list](README.md#readme) side by side. This file is gener
 | [Omnilingual ASR](https://github.com/facebookresearch/omnilingual-asr) | MSA, Egyptian, Levantine, Gulf, Iraqi, Maghrebi, Sudanese | Apache-2.0 | offline | free | [2026-12-10](https://github.com/facebookresearch/omnilingual-asr/blob/main/src/omnilingual_asr/models/wav2vec2_llama/lang_ids.py) |
 | [Vosk](https://github.com/alphacep/vosk-api) | MSA, Maghrebi | Apache-2.0 | offline | free | [2026-12-10](https://alphacephei.com/vosk/models) |
 | [Whisper](https://github.com/openai/whisper) | MSA | MIT | offline | free | [2026-12-10](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) |
-| [Whisper large-v3-turbo Arabic Dialectal](https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2) | Gulf, Egyptian, Iraqi, Levantine, Maghrebi, Sudanese, dialects (not named) | Apache-2.0 | offline | free | [2026-12-10](https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2) |
+| [Whisper large-v3-turbo Arabic Dialectal](https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2) | Gulf, Egyptian, Iraqi, Levantine, Maghrebi, Sudanese | Apache-2.0 | offline | free | [2026-12-11](https://huggingface.co/oddadmix/whisper-large-v3-turbo-arabic-dialectal-v2) |
 
 ## Text to Speech
 
@@ -78,13 +78,13 @@ All 108 entries of [the list](README.md#readme) side by side. This file is gener
 | [Amazon Polly](https://aws.amazon.com/polly/) | MSA, Gulf | Proprietary | cloud API | free tier | [2026-12-10](https://docs.aws.amazon.com/polly/latest/dg/available-voices.html) |
 | [ArTST TTS (ClArTTS)](https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar) | Classical | CC-BY-NC-4.0 | offline | free | [2026-12-10](https://huggingface.co/MBZUAI/speecht5_tts_clartts_ar) |
 | [Azure AI Speech (text to speech)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts) | Egyptian, Gulf, Levantine, Maghrebi, Iraqi | Proprietary | cloud API | free tier | [2026-12-10](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts) |
-| [Coqui TTS (Idiap fork) with XTTS-v2](https://github.com/idiap/coqui-ai-TTS) | MSA | MPL-2.0 | offline | free | [2026-12-10](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) |
+| [Coqui TTS (Idiap fork) with XTTS-v2](https://github.com/idiap/coqui-ai-TTS) | MSA | MPL-2.0 (code); Coqui Public Model License (XTTS-v2 weights) | offline | free | [2026-12-10](https://coqui-tts.readthedocs.io/en/latest/models/xtts.html) |
 | [ElevenLabs Text to Speech](https://elevenlabs.io/text-to-speech) | MSA, Gulf | Proprietary | cloud API | free tier | [2026-12-10](https://elevenlabs.io/docs/overview/models) |
 | [Fish Audio S2 Pro](https://huggingface.co/fishaudio/s2-pro) | MSA | Fish Audio Research License | offline | free | [2026-12-10](https://huggingface.co/fishaudio/s2-pro) |
 | [Google Cloud Text-to-Speech](https://cloud.google.com/text-to-speech) | MSA | Proprietary | cloud API | free tier | [2026-12-10](https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types) |
 | [MMS-TTS Arabic](https://huggingface.co/facebook/mms-tts-ara) | MSA | CC-BY-NC-4.0 | offline | free | [2026-12-10](https://huggingface.co/facebook/mms-tts-ara) |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | MSA | GPL-3.0 | offline | free | [2026-12-10](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) |
-| [tts_arabic](https://github.com/nipponjo/tts_arabic) | MSA | MIT | offline | free | [2026-12-10](https://github.com/nipponjo/tts_arabic) |
+| [tts_arabic](https://github.com/nipponjo/tts_arabic) | MSA | MIT (code); non-commercial mix of CC-BY-4.0 and CPML (multi-speaker weights) | offline | free | [2026-12-11](https://github.com/nipponjo/tts_arabic) |
 
 ## Translation
 
@@ -156,7 +156,7 @@ All 108 entries of [the list](README.md#readme) side by side. This file is gener
 
 | Name | Arabic | License | Runs | Cost | Checked |
 | --- | --- | --- | --- | --- | --- |
-| [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | Classical | MIT | offline | free | [2026-12-10](https://github.com/ibnsaleem29/dorar-hadith-mcp) |
+| [Dorar Hadith MCP](https://github.com/ibnsaleem29/dorar-hadith-mcp) | Classical | MIT | cloud API | free | [2026-12-11](https://github.com/ibnsaleem29/dorar-hadith-mcp) |
 | [hadith-mcp](https://github.com/ovehbe/hadith-mcp) | Classical | GPL-3.0 | offline | free | [2026-12-10](https://github.com/ovehbe/hadith-mcp) |
 | [Quran Search Engine MCP](https://github.com/adelpro/quran-search-engine-mcp) | Classical | MIT | offline or cloud API | free | [2026-12-10](https://github.com/adelpro/quran-search-engine-mcp) |
 | [quran-mcp](https://github.com/quran/quran-mcp) | Classical | Quran Foundation General Public License (QFGPL) 1.0 | offline or cloud API | free | [2026-12-10](https://github.com/quran/quran-mcp) |

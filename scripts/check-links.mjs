@@ -19,6 +19,44 @@ const HEADERS = {
 const DEAD_STATUS = new Set([404, 410]);
 const DEAD_CODES = new Set(["ENOTFOUND", "EAI_NONAME", "ERR_INVALID_URL", "CERT_HAS_EXPIRED", "ERR_TLS_CERT_ALTNAME_INVALID", "DEPTH_ZERO_SELF_SIGNED_CERT"]);
 
+const MAX_REDIRECTS = 5;
+
+/**
+ * False for hosts the checker must not visit: localhost, internal names, and IP literals in
+ * loopback, private, link-local (cloud metadata), shared or unspecified ranges. A link list is
+ * public data, so a link (or a redirect) to such a host is never a real entry. Names that
+ * resolve to a private address are not caught here; the checker only reads status codes.
+ */
+export function isPublicHost(hostname) {
+  const h = hostname.toLowerCase().replace(/^\[|\]$/g, "").replace(/\.$/, "");
+  if (!h || h === "localhost" || h.endsWith(".localhost") || h.endsWith(".internal") || h.endsWith(".local")) return false;
+  const v4 = h.match(/^(?:::ffff:)?(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);
+  if (v4) {
+    const [a, b] = [Number(v4[1]), Number(v4[2])];
+    return !(a === 0 || a === 10 || a === 127 || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || (a === 100 && b >= 64 && b <= 127) || a >= 224);
+  }
+  if (h.includes(":")) {
+    // URL() writes an IPv4-mapped address in hex, for example ::ffff:7f00:1.
+    if (h === "::" || h === "::1" || /^::ffff:/.test(h) || /^f[cd]/.test(h) || /^fe[89ab]/.test(h)) return false;
+  }
+  return true;
+}
+
+/** fetch, following redirects by hand so that every hop goes through isPublicHost. */
+async function fetchChecked(url, init, fetchImpl) {
+  let current = url;
+  for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
+    const u = new URL(current);
+    if (!/^https?:$/.test(u.protocol) || !isPublicHost(u.hostname)) return { blocked: `not checked: ${u.protocol === "http:" || u.protocol === "https:" ? "private or local address" : `${u.protocol} link`}${hop ? " after a redirect" : ""}` };
+    const res = await fetchImpl(current, { ...init, redirect: "manual" });
+    const location = res.status >= 300 && res.status < 400 ? res.headers?.get?.("location") : null;
+    if (!location) return { res };
+    if (res.body && typeof res.body.cancel === "function") res.body.cancel().catch(() => {});
+    current = new URL(location, current).href;
+  }
+  return { blocked: `more than ${MAX_REDIRECTS} redirects` };
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function errorCode(err) {
@@ -52,7 +90,9 @@ export async function checkUrl(url, { fetchImpl = fetch, timeout = 20000, retryD
     let status = 0;
     for (const method of ["HEAD", "GET"]) {
       try {
-        const res = await fetchImpl(url, { method, headers: HEADERS, redirect: "follow", signal: AbortSignal.timeout(timeout) });
+        // One timeout covers the whole chain of redirects.
+        const { res, blocked } = await fetchChecked(url, { method, headers: HEADERS, signal: AbortSignal.timeout(timeout) }, fetchImpl);
+        if (blocked) return { url, state: "warn", detail: blocked };
         status = res.status;
         if (status === 429) wait = Math.max(retryDelay, retryAfter(res.headers?.get?.("retry-after")) ?? 0);
         if (res.body && typeof res.body.cancel === "function") res.body.cancel().catch(() => {});

@@ -50,7 +50,7 @@ The list lives in [data/entries.yaml](data/entries.yaml). `README.md` and `TABLE
 | `url` | yes | Canonical `https://` link: repository, model card or product page. |
 | `category` | yes | `llms`, `embeddings`, `ocr`, `speech-to-text`, `text-to-speech`, `translation`, `datasets`, `benchmarks`, `libraries`, `mcp` |
 | `description` | yes | One objective sentence. Starts with a capital letter, ends with a period, at most 160 characters. No `\|`, `\`, `<`, `>`, `` ` ``, `[` or `]`. |
-| `arabic` | yes | A list of: `msa`, `classical`, `egyptian`, `levantine`, `gulf`, `iraqi`, `maghrebi`, `sudanese`, `multi-dialect`. Only what the source states. If it just says "Arabic", use `[msa]`. |
+| `arabic` | yes | A list of: `msa`, `classical`, `egyptian`, `levantine`, `gulf`, `iraqi`, `maghrebi`, `sudanese`, `multi-dialect`. Only what the source states. If it just says "Arabic", use `[msa]`. Use `multi-dialect` only when the source names no dialect; do not mix it with named dialects. |
 | `license` | yes | An SPDX id such as `Apache-2.0`, or the exact license name, or `Proprietary`. |
 | `runs` | yes | `local` (runs offline), `cloud` (hosted API only), or `both`. |
 | `cost` | yes | `free`, `freemium` (free tier, then paid), or `paid`. |
