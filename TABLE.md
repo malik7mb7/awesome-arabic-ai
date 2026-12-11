@@ -139,7 +139,7 @@ All 108 entries of [the list](README.md#readme) side by side. This file is gener
 | Name | Arabic | License | Runs | Cost | Checked |
 | --- | --- | --- | --- | --- | --- |
 | [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) | MSA | LGPL-3.0 | offline | free | [2026-12-10](https://packagist.org/packages/khaled.alshamaa/ar-php) |
-| [arabic-kit](https://github.com/malik7mb7) (coming soon) | MSA | MIT | offline | free | [2026-12-10](https://github.com/malik7mb7) |
+| [arabic-kit](https://github.com/malik7mb7/arabic-kit) | MSA | MIT | offline | free | [2026-12-11](https://github.com/malik7mb7/arabic-kit) |
 | [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) | MSA, dialects (not named) | MIT | offline | free | [2026-12-10](https://github.com/CAMeL-Lab/camel_tools) |
 | [CAMeLBERT](https://github.com/CAMeL-Lab/CAMeLBERT) | MSA, Classical, dialects (not named) | Apache-2.0 | offline | free | [2026-12-10](https://huggingface.co/CAMeL-Lab/bert-base-arabic-camelbert-mix) |
 | [CATT](https://github.com/abjadai/catt) | MSA | Apache-2.0 | offline | free | [2026-12-10](https://github.com/abjadai/catt) |

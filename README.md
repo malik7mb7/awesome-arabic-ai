@@ -160,7 +160,7 @@ Evaluation suites and leaderboards for Arabic.
 Developer libraries for Arabic text processing.
 
 - [Ar-PHP](https://github.com/khaled-alshamaa/ar-php) - PHP library for Arabic search, transliteration, number spelling, glyph shaping, sentiment, and Hijri dates. **Arabic:** MSA · **License:** LGPL-3.0 · **Runs:** offline · **Cost:** free.
-- [arabic-kit](https://github.com/malik7mb7) (by the maintainer of this list, coming soon) - JavaScript and PHP library for amounts in words, Arabic text cleanup, Hijri dates, and Levant and Gulf phone and IBAN checks, with an MCP server. **Arabic:** MSA · **License:** MIT · **Runs:** offline · **Cost:** free.
+- [arabic-kit](https://github.com/malik7mb7/arabic-kit) (by the maintainer of this list) - JavaScript and PHP library for amounts in words, Arabic text cleanup, Hijri dates, and Levant and Gulf phone and IBAN checks, with an MCP server. **Arabic:** MSA · **License:** MIT · **Runs:** offline · **Cost:** free.
 - [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) - Python toolkit for Arabic pre-processing, morphological analysis, dialect identification, NER, and sentiment. **Arabic:** MSA, dialects (not named) · **License:** MIT · **Runs:** offline · **Cost:** free.
 - [CAMeLBERT](https://github.com/CAMeL-Lab/CAMeLBERT) - BERT models pre-trained on MSA, dialectal, and classical Arabic, loadable with Hugging Face Transformers. **Arabic:** MSA, Classical, dialects (not named) · **License:** Apache-2.0 · **Runs:** offline · **Cost:** free.
 - [CATT](https://github.com/abjadai/catt) - Transformer-based Arabic diacritization models with a pip package and downloadable checkpoints. **Arabic:** MSA · **License:** Apache-2.0 · **Runs:** offline · **Cost:** free.

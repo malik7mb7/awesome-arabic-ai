@@ -1282,14 +1282,14 @@
   note: "Multilingual v2 lists 'Arabic (Saudi Arabia, UAE)', mapped to gulf; other models list only 'Arabic (ar)'. Free plan: 10k characters."
 
 - name: arabic-kit
+  url: https://github.com/malik7mb7/arabic-kit
   category: libraries
   description: JavaScript and PHP library for amounts in words, Arabic text cleanup, Hijri dates, and Levant and Gulf phone and IBAN checks, with an MCP server.
   arabic: [msa]
   license: MIT
   runs: local
   cost: free
-  checked: 2026-12-10
-  source: https://github.com/malik7mb7
+  checked: 2026-12-11
+  source: https://github.com/malik7mb7/arabic-kit
   by_maintainer: true
-  status: coming-soon
-  note: Not published yet. Planned npm name @malik7mb7/arabic-kit. Add url when the repository is public.
+  note: Not on npm or Packagist yet; the README shows how to install it from GitHub.
